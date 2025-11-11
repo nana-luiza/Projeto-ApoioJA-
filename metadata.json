@@ -1,0 +1,7 @@
+{
+  "name": "ApoioJA",
+  "description": "A secure and welcoming digital channel for reporting incidents and receiving emotional support. Users can anonymously report aggression, bullying, and other issues, chat with an empathetic AI chatbot, and find nearby safe places and support services.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
